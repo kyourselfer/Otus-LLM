@@ -1,3 +1,5 @@
+# Источник кода форкнут:  https://github.com/NickOsipov/otus-ds-basic-tutorial
+
 # OTUS. Data Science Basic Tutorial
 
 # Установка и настройка окружения
